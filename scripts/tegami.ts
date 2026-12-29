@@ -10,7 +10,7 @@ const paper = tegami({
     },
   },
   packages: {
-    castlejs: {
+    castlemq: {
       prerelease: 'rc',
     },
   },

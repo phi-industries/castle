@@ -1,0 +1,19 @@
+core:changelogs:
+  - content:
+      "---\npackages:\n  castlemq:\n    type: patch\n---\n\n### Faster setup in Amp orbs\n\nCastle
+      contributors can run `vp check` and `vp test` as soon as an Amp orb starts. Orbs
+      reuse\nNode.js 24, workspace dependencies, and the Docker images for Redis integration
+      tests.\n"
+    filename: 2026-12-29-my8fs2ja.md
+    v: 0.0.0
+core:packages:
+  - changelogIds:
+      - 2026-12-29-my8fs2ja.md
+    id: npm:castlemq
+    updated: true
+  - id: npm:docs
+    updated: false
+npm:packages:
+  - distTag: rc
+    id: npm:castlemq
+  - id: npm:docs

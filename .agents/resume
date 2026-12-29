@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+sudo systemctl start docker
+if [[ ! -w /run/docker.sock ]]; then
+  sudo chown "$(id -un)" /run/docker.sock
+fi

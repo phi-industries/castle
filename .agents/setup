@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [[ $(node --version) != v24.* ]]; then
+  echo 'Installing Node.js 24'
+  time npm install --global --prefix "$HOME/.local" --allow-scripts=node --no-audit --no-fund node@24
+fi
+
+echo "Installing workspace dependencies with Node.js $(node --version)"
+time pnpm install --frozen-lockfile
+if ! command -v vp >/dev/null; then
+  mkdir -p "$HOME/.local/bin"
+  ln -s "$PWD/node_modules/.bin/vp" "$HOME/.local/bin/vp"
+fi
+
+echo 'Preparing Docker for Testcontainers'
+time sudo systemctl start docker
+for image in redis:7.4-alpine testcontainers/ryuk:0.14.0; do
+  if ! sudo docker image inspect "$image" >/dev/null 2>&1; then
+    echo "Pulling $image"
+    time sudo docker pull --quiet "$image"
+  fi
+done

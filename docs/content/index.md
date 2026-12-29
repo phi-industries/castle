@@ -10,7 +10,7 @@ on both sides of Redis.
 ## Install
 
 ```npm
-npm install castlejs arktype bullmq
+npm install castlemq@rc arktype bullmq
 ```
 
 ArkType supplies the schemas in this example. You can use any Standard Schema v1 validator such as

@@ -1,6 +1,6 @@
 {
   "name": "castlemq",
-  "version": "1.0.0-rc",
+  "version": "1.0.0",
   "description": "A type-safe BullMQ library for defining queues and validating job inputs.",
   "keywords": [
     "bullmq",

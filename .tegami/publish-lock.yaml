@@ -1,0 +1,8 @@
+core:packages:
+  - id: npm:castlemq
+    updated: true
+  - id: npm:docs
+    updated: false
+npm:packages:
+  - id: npm:castlemq
+  - id: npm:docs

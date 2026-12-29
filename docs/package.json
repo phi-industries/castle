@@ -1,0 +1,27 @@
+{
+  "name": "docs",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "portless castle vuesho dev",
+    "build": "vuesho build",
+    "preview": "vuesho preview",
+    "types:check": "vuesho prepare && tsc --project tsconfig.vuesho.json --runExternalCode",
+    "postinstall": "vuesho prepare"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^6.0.1",
+    "@fontsource-variable/geist-mono": "^6.0.1",
+    "@pierre/highlights": "^0.7.0",
+    "takumi-js": "^2.23.2",
+    "vue": "^3.5.47",
+    "vuesho": "^0.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@vue/content-mapper": "4.0.0-alpha.13",
+    "portless": "catalog:",
+    "typescript": "^7.1.2",
+    "vite": "catalog:"
+  }
+}

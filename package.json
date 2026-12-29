@@ -1,0 +1,64 @@
+{
+  "name": "castlejs",
+  "version": "1.0.0-rc",
+  "description": "A type-safe BullMQ library for defining queues and validating job inputs.",
+  "keywords": [
+    "bullmq",
+    "job-queue",
+    "redis",
+    "standard-schema",
+    "typescript"
+  ],
+  "homepage": "https://castle.byphi.work",
+  "bugs": {
+    "url": "https://github.com/phi-industries/castle/issues"
+  },
+  "license": "MIT",
+  "author": "Toby Nguyen <hi@tobyngn.me>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/phi-industries/castle.git"
+  },
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "test": "vp test",
+    "check": "vp check",
+    "tegami": "jiti scripts/tegami.ts",
+    "prepublishOnly": "vp run build",
+    "prepare": "vp config"
+  },
+  "dependencies": {
+    "@standard-schema/spec": "^1.1.0",
+    "bullmq": "^5.81.6"
+  },
+  "devDependencies": {
+    "@tobyngn/oxconfig": "catalog:",
+    "@tobyngn/tsconfig": "catalog:",
+    "@types/node": "^26.6.5",
+    "arktype": "^3.0.11",
+    "jiti": "catalog:",
+    "tegami": "catalog:",
+    "testcontainers": "^12.2.4",
+    "tsrs": "catalog:",
+    "vite-plus": "catalog:"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.31.0",
+      "onFail": "download"
+    }
+  }
+}

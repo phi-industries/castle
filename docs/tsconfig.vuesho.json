@@ -1,0 +1,15 @@
+{
+  "extends": "./tsconfig.json",
+  "contentMappers": [
+    { "package": "@vue/content-mapper", "options": { "plugins": ["vuesho/type-check"] } },
+    {
+      "package": "@vue/content-mapper",
+      "extensions": [".md"],
+      "options": {
+        "format": "vuesho",
+        "lib": "vuesho/type-check/vue",
+        "plugins": ["vuesho/type-check"]
+      }
+    }
+  ]
+}
